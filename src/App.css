@@ -1,38 +1,1106 @@
-.App {
-  text-align: center;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+html,
+body {
+    width: 100%;
+    height: 100%;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 80px;
+    border-bottom: 1px solid black;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.leftNav {
+    display: flex;
+    align-items: center;
 }
 
-.App-link {
-  color: #61dafb;
+.logo {
+    /* width: 70px; */
+    height: 70px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.logo img {
+    width: 100%;
+}
+
+.name {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.name h1 {
+    font-size: 40px;
+}
+
+.name h2 {
+    text-transform: uppercase;
+    font-size: 15px;
+}
+
+.rightNav ul {
+    list-style-type: none;
+    display: flex;
+    gap: 80px;
+    font-size: 30px;
+}
+
+/* Hero Section */
+.hero {
+    padding: 80px;
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.leftHero {
+    display: flex;
+    gap: 30px;
+    width: 50%;
+    flex-direction: column;
+}
+
+.leftHero h3 {
+    font-size: 90px;
+    text-transform: capitalize;
+}
+
+.leftHero p {
+    font-size: 50px;
+}
+
+.leftHero button {
+    font-size: 40px;
+    padding: 20px 50px;
+    border: none;
+    background-color: rgba(148, 195, 190, 0.595);
+    width: fit-content;
+    border-radius: 30px;
+}
+
+.rightHero {
+    display: flex;
+    width: 50%;
+    justify-content: center;
+}
+
+.card {
+    width: 90%;
+    height: 90%;
+    background-color: rgb(60, 110, 104);
+    border-radius: 60px;
+    position: relative;
+}
+
+.card img {
+    position: absolute;
+    top: 0;
+    width: 97%;
+    border-radius: 35px;
+    height: 94%;
+}
+
+.card .outerBorder {
+    position: absolute;
+    z-index: 999;
+    width: 97%;
+    border-radius: 35px;
+    height: 94%;
+    border: 2px solid rgb(255, 255, 255);
+    rotate: 5deg;
+}
+
+/* Tech Section */
+.techSection {
+    padding: 80px;
+}
+
+.techCardTine {
+    width: 100%;
+    background-color: rgb(60, 110, 104);
+    display: flex;
+    justify-content: end;
+    border-radius: 50px;
+}
+
+.techCard {
+    width: 99%;
+    background-color: rgb(255, 255, 255);
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+    height: 800px;
+    padding-left: 50px;
+}
+
+.leftTech {
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+.leftTech .card {
+    width: 100%;
+    height: 60%;
+    background-color: rgb(60, 110, 104);
+    border-radius: 60px;
+    position: relative;
+}
+
+.leftTech .card img {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 97%;
+    border-radius: 35px;
+    height: 94%;
+}
+
+.leftTech .card .outerBorder {
+    position: absolute;
+    z-index: 999;
+    right: 0;
+    width: 97%;
+    border-radius: 35px;
+    height: 94%;
+    border: 4px solid rgb(255, 255, 255);
+    rotate: -5deg;
+}
+
+.rightTech {
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+}
+
+.rightTech h3 {
+    font-size: 90px;
+    text-transform: capitalize;
+}
+
+.rightTech p {
+    font-size: 50px;
+}
+
+/* Why Choose Spectech Section */
+.whyChooseSection {
+    padding: 60px 80px;
+}
+
+.whyChooseSection .container {
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+}
+
+.whyChooseSection .left {
+    width: 55%;
+}
+
+.whyChooseSection .left h1 {
+    font-size: 100px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.whyChooseSection .left h1 span {
+    color: #1995a5;
+    text-decoration: underline;
+}
+
+.whyChooseSection .left p {
+    font-size: 60px;
+    word-spacing: 10px;
+}
+
+.whyChooseSection .right {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+
+.whyChooseSection .box {
+    background: #d0e6e9;
+    padding: 15px 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.1);
+    width: 400px;
+}
+
+.whyChooseSection .box p {
+    font-size: 30px;
+    margin-top: 10px;
+    font-weight: 100;
+    color: rgba(0, 0, 0, 0.832);
+}
+
+.whyChooseSection .box h3 {
+    color: #3b6978;
+    margin-bottom: 8px;
+    font-size: 40px;
+}
+
+.whyChooseSection .feature {
+    margin-bottom: 25px;
+    border-left: 3px solid #1995a5;
+    padding: 50px 0;
+    padding-left: 12px;
+    width: 400px;
+}
+
+.whyChooseSection .feature h3 {
+    color: #1995a5;
+    font-weight: 600;
+    margin-bottom: 6px;
+    font-size: 40px;
+    font-weight: 100;
+    margin-left: 20px;
+}
+
+.whyChooseSection .feature p {
+    color: #444;
+    margin-left: 20px;
+    font-size: 30px;
+}
+
+/* Languages Section */
+.languageSection {
+    background: #f9f9f9;
+    padding: 2rem 0;
+}
+
+.languageSection h2 {
+    font-size: 80px;
+    margin: 5rem;
+    text-align: center;
+}
+
+.marquee {
+    display: flex;
+    overflow: hidden;
+    user-select: none;
+    gap: 1rem;
+    mask-image: linear-gradient(to right,
+            rgba(0, 0, 0, 0),
+            rgb(0, 0, 0) 20%,
+            rgb(0, 0, 0) 80%,
+            rgba(0, 0, 0, 0));
+}
+
+.marquee__group {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 2rem;
+    min-width: 100%;
+    animation: scroll-x 20s linear infinite;
+}
+
+.marquee img {
+    width: 600px;
+    height: 300px;
+    font-weight: bold;
+    color: #333;
+    padding: 0.5rem 5rem;
+    background: #1995a53c;
+    border-radius: 30px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .marquee__group {
+        animation-play-state: paused;
+    }
+}
+
+.marquee--reverse .marquee__group {
+    animation-direction: reverse;
+    animation-delay: -3s;
+}
+
+@keyframes scroll-x {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(calc(-100% - 1rem));
+    }
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    margin: auto;
+    max-width: 100vw;
+}
+
+/* Project Section */
+.projects-section {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: Arial, sans-serif;
+}
+
+.projects-section h2 {
+    font-size: 80px;
+    text-align: center;
+    text-decoration: underline;
+    color: #1995a5;
+}
+
+.projects-section input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.projects-section .filters {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin: 40px;
+}
+
+.projects-section .filters label {
+    padding: 8px 14px;
+    border-radius: 20px;
+    background: #eee;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.projects-section .filters label:hover {
+    background: #ddd;
+}
+
+#filter-all:checked~.filters label[for="filter-all"],
+#filter-live:checked~.filters label[for="filter-live"],
+#filter-students:checked~.filters label[for="filter-students"] {
+    background: #333;
+    color: #fff;
+}
+
+.projects-section .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.projects-section .card {
+    background: #f8f8f8;
+    border-radius: 8px;
+    padding: 12px;
+    text-align: center;
+}
+
+.projects-section .thumb {
+    /* background: #651a1a; */
+    background-image: url(https://tmmnursingcollege.in/wp-content/uploads/elementor/thumbs/Computer-Lab-02-q59alxkw3d4s38f3mk860lgxajiebl1sxa0uxckqzk.jpg);
+    height: 220px;
+    border-radius: 15px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    color: #555;
+}
+
+.projects-section .tag {
+    font-size: 13px;
+    color: #666;
+    margin: 6px 0 0;
+}
+
+#filter-live:checked~.grid .card:not([data-cat~="live"]) {
+    display: none;
+}
+
+#filter-students:checked~.grid .card:not([data-cat~="students"]) {
+    display: none;
+}
+
+/* Responsive Design */
+
+/* Tablet screens (max-width: 1024px) */
+@media (max-width: 1024px) {
+    nav {
+        padding: 20px 40px;
+        flex-direction: row;
+        gap: 20px;
+    }
+
+    .rightNav ul {
+        gap: 40px;
+        font-size: 24px;
+    }
+
+    .hero {
+        padding: 40px;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .leftHero,
+    .rightHero {
+        width: 100%;
+        text-align: center;
+    }
+
+    .leftHero h3 {
+        font-size: 60px;
+    }
+
+    .leftHero p {
+        font-size: 30px;
+    }
+
+    .leftHero button {
+        font-size: 30px;
+        padding: 15px 40px;
+    }
+
+    .rightHero .card {
+        width: 80%;
+        margin: 20px auto;
+    }
+
+    .techSection {
+        padding: 40px;
+    }
+
+    .techCard {
+        flex-direction: column;
+        height: auto;
+        gap: 50px;
+        padding: 20px;
+    }
+
+    .leftTech,
+    .rightTech {
+        width: 100%;
+        text-align: center;
+    }
+
+    .rightTech h3 {
+        font-size: 60px;
+    }
+
+    .rightTech p {
+        font-size: 30px;
+    }
+
+    .whyChooseSection {
+        padding: 40px 40px;
+    }
+
+    .whyChooseSection .container {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .whyChooseSection .left {
+        width: 100%;
+        text-align: center;
+    }
+
+    .whyChooseSection .left h1 {
+        font-size: 70px;
+    }
+
+    .whyChooseSection .left p {
+        font-size: 40px;
+    }
+
+    .whyChooseSection .right {
+        align-items: center;
+    }
+
+    .whyChooseSection .box,
+    .whyChooseSection .feature {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .languageSection h2 {
+        font-size: 60px;
+        margin: 3rem;
+    }
+
+    .marquee img {
+        width: 400px;
+        height: 200px;
+        padding: 0.5rem 2rem;
+    }
+
+    .projects-section {
+        max-width: 100%;
+    }
+
+    .projects-section h2 {
+        font-size: 60px;
+    }
+
+    .projects-section .grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Mobile screens (max-width: 768px) */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .rightNav ul {
+        flex-direction: column;
+        gap: 20px;
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .logo {
+        width: 50px;
+        height: 50px;
+    }
+
+    .name h1 {
+        font-size: 30px;
+    }
+
+    .name h2 {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 20px;
+    }
+
+    .leftHero h3 {
+        font-size: 40px;
+    }
+
+    .leftHero p {
+        font-size: 20px;
+    }
+
+    .leftHero button {
+        font-size: 20px;
+        padding: 10px 30px;
+    }
+
+    .rightHero .card {
+        width: 100%;
+    }
+
+    .techSection {
+        padding: 20px;
+    }
+
+    .techCard {
+        padding: 15px;
+    }
+
+    .leftTech .card {
+        width: 100%;
+        height: 50%;
+    }
+
+    .rightTech h3 {
+        font-size: 40px;
+    }
+
+    .rightTech p {
+        font-size: 20px;
+    }
+
+    .whyChooseSection {
+        padding: 20px;
+    }
+
+    .whyChooseSection .left h1 {
+        font-size: 50px;
+    }
+
+    .whyChooseSection .left p {
+        font-size: 25px;
+        word-spacing: 5px;
+    }
+
+    .whyChooseSection .box h3,
+    .whyChooseSection .feature h3 {
+        font-size: 30px;
+    }
+
+    .whyChooseSection .box p,
+    .whyChooseSection .feature p {
+        font-size: 20px;
+    }
+
+    .languageSection h2 {
+        font-size: 40px;
+        margin: 2rem;
+    }
+
+    .marquee img {
+        width: 200px;
+        height: 100px;
+        padding: 0.5rem 1rem;
+    }
+
+    .projects-section h2 {
+        font-size: 40px;
+    }
+
+    .projects-section .filters {
+        flex-wrap: wrap;
+        gap: 5px;
+        margin: 20px;
+    }
+
+    .projects-section .filters label {
+        padding: 6px 10px;
+        font-size: 14px;
+    }
+
+    .projects-section .thumb {
+        height: 100px;
+    }
+}
+
+/* Small mobile screens (max-width: 480px) */
+@media (max-width: 480px) {
+    nav {
+        padding: 15px;
+    }
+
+    .rightNav ul {
+        gap: 15px;
+        font-size: 18px;
+    }
+
+    .logo {
+        width: 40px;
+        height: 40px;
+    }
+
+    .name h1 {
+        font-size: 24px;
+    }
+
+    .name h2 {
+        font-size: 10px;
+    }
+
+    .hero {
+        padding: 15px;
+    }
+
+    .leftHero h3 {
+        font-size: 30px;
+    }
+
+    .leftHero p {
+        font-size: 16px;
+    }
+
+    .leftHero button {
+        font-size: 16px;
+        padding: 8px 20px;
+    }
+
+    .techSection {
+        padding: 15px;
+    }
+
+    .techCard {
+        gap: 30px;
+    }
+
+    .leftTech .card {
+        height: 40%;
+    }
+
+    .rightTech h3 {
+        font-size: 30px;
+    }
+
+    .rightTech p {
+        font-size: 16px;
+    }
+
+    .whyChooseSection {
+        padding: 15px;
+    }
+
+    .whyChooseSection .left h1 {
+        font-size: 40px;
+    }
+
+    .whyChooseSection .left p {
+        font-size: 20px;
+    }
+
+    .whyChooseSection .box,
+    .whyChooseSection .feature {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .whyChooseSection .box h3,
+    .whyChooseSection .feature h3 {
+        font-size: 24px;
+    }
+
+    .whyChooseSection .box p,
+    .whyChooseSection .feature p {
+        font-size: 16px;
+    }
+
+    .languageSection h2 {
+        font-size: 30px;
+        margin: 1.5rem;
+    }
+
+    .marquee img {
+        width: 150px;
+        height: 75px;
+        padding: 0.3rem 0.5rem;
+    }
+
+    .projects-section h2 {
+        font-size: 30px;
+    }
+
+    .projects-section .filters label {
+        padding: 5px 8px;
+        font-size: 12px;
+    }
+
+    .projects-section .thumb {
+        height: 80px;
+        font-size: 12px;
+    }
+
+    .projects-section .card h3 {
+        font-size: 16px;
+    }
+
+    .projects-section .tag {
+        font-size: 12px;
+    }
+}
+
+
+/* Filter buttons styling */
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 12px 24px;
+    border: 2px solid #ddd;
+    background: white;
+    color: #333;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.filter-btn:hover {
+    background: #f0f0f0;
+    border-color: #bbb;
+}
+
+.filter-btn.active {
+    background: #007bff;
+    color: white;
+    border-color: #007bff;
+}
+
+/* Project cards styling */
+.project-card {
+    transition: all 0.3s ease;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    overflow: hidden;
+    background: white;
+}
+
+.project-info {
+    padding: 15px;
+}
+
+.project-info h3 {
+    margin: 0 0 8px 0;
+    font-size: 16px;
+    color: #333;
+}
+
+.tag {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: 500;
+    margin: 0;
+}
+
+.tag.live {
+    background: #e8f5e8;
+    color: #28a745;
+}
+
+.tag.students {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.no-projects {
+    text-align: center;
+    padding: 40px;
+    color: #666;
+}
+
+/* Grid responsive behavior */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.thumb {
+    height: 200px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Navigation Styles */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+.leftNav {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.name {
+    text-align: left;
+}
+
+.name h1 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: #333;
+    text-transform: capitalize;
+    text-align: left;
+}
+
+.name h2 {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #666;
+    font-weight: normal;
+    text-align: right;
+}
+
+/* Hide hamburger menu and checkbox by default */
+.menu-toggle {
+    display: none;
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    padding: 10px;
+    z-index: 1001;
+    position: absolute;
+    right: 2rem;
+}
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background-color: #333;
+    margin: 3px 0;
+    transition: 0.3s;
+    border-radius: 2px;
+}
+
+/* Desktop Navigation */
+.rightNav ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 2rem;
+}
+
+.rightNav ul li {
+    cursor: pointer;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    font-weight: 500;
+    color: #333;
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+
+    /* Show hamburger menu on mobile - positioned at the end */
+    .hamburger {
+        display: flex;
+        position: absolute;
+        right: 2rem;
+    }
+
+    /* Hide desktop menu on mobile */
+    .rightNav {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 70%;
+        height: 100vh;
+        background: white;
+        box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+        transition: right 0.3s ease;
+        z-index: 1000;
+        padding-top: 80px;
+    }
+
+    .rightNav ul {
+        flex-direction: column;
+        gap: 0;
+        padding: 2rem;
+    }
+
+    .rightNav ul li {
+        padding: 1rem 0;
+        border-bottom: 1px solid #eee;
+        font-size: 1.1rem;
+        text-align: center;
+    }
+
+    .rightNav ul li:last-child {
+        border-bottom: none;
+    }
+
+    /* Show menu when checkbox is checked */
+    .menu-toggle:checked~.rightNav {
+        right: 0;
+    }
+
+    /* Animate hamburger to X when menu is open */
+    .menu-toggle:checked~.hamburger span:nth-child(1) {
+        transform: rotate(-45deg) translate(-5px, 6px);
+    }
+
+    .menu-toggle:checked~.hamburger span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle:checked~.hamburger span:nth-child(3) {
+        transform: rotate(45deg) translate(-5px, -6px);
+    }
+
+    /* Add backdrop overlay */
+    .menu-toggle:checked~.rightNav::before {
+        content: '';
+        position: fixed;
+        top: 0;
+        left: -30%;
+        width: 30%;
+        height: 100vh;
+        background: rgba(0, 0, 0, 0.5);
+        z-index: -1;
+    }
+}
+
+/* Tablet Styles */
+@media (max-width: 1024px) and (min-width: 769px) {
+    .rightNav ul {
+        gap: 1.5rem;
+    }
+
+    .rightNav ul li {
+        font-size: 0.9rem;
+        padding: 0.4rem 0.8rem;
+    }
+}
+
+/* Small Mobile Styles */
+@media (max-width: 480px) {
+    nav {
+        padding: 1rem;
+    }
+
+    .hamburger {
+        right: 1rem;
+    }
+
+    .name h1 {
+        font-size: 1.2rem;
+    }
+
+    .name h2 {
+        font-size: 0.8rem;
+    }
+
+    .logo img {
+        width: 40px;
+        height: 40px;
+    }
+
+    .rightNav {
+        width: 80%;
+    }
 }
